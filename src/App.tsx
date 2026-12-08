@@ -82,6 +82,10 @@ export default function App() {
             </h1>
             <h2>{profile.title}</h2>
             <p className="tagline">{profile.tagline}</p>
+            <a className="resume-btn" href={profile.resume} target="_blank" rel="noreferrer">
+              Download CV
+              <ArrowIcon />
+            </a>
 
             <nav className="nav" aria-label="In-page navigation">
               <ul>
@@ -167,6 +171,10 @@ export default function App() {
                 </li>
               ))}
             </ol>
+            <a className="resume-link" href={profile.resume} target="_blank" rel="noreferrer">
+              View full résumé
+              <ArrowIcon />
+            </a>
             <p className="education">
               <span className="card-meta">2017 — 2022</span>
               <span>

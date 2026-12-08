@@ -286,6 +286,47 @@ section > p {
   line-height: 1.5;
 }
 
+.resume-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 1.5rem;
+  padding: 0.6rem 1.1rem;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  transition: background 0.2s;
+}
+.resume-btn:hover {
+  background: var(--accent-soft);
+}
+.resume-link {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.3rem;
+  margin-top: 3rem;
+  color: var(--text-strong);
+  font-weight: 600;
+  border-bottom: 1px solid transparent;
+  transition:
+    color 0.2s,
+    border-color 0.2s;
+}
+.resume-btn .arrow,
+.resume-link .arrow {
+  transform: none;
+}
+.resume-link:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.resume-link:hover .arrow,
+.resume-btn:hover .arrow {
+  transform: translate(2px, -2px);
+}
+
 .education {
   display: grid;
   gap: 0.25rem;

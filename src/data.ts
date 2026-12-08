@@ -6,6 +6,7 @@ export const profile = {
   location: "Ho Chi Minh City, Viet Nam",
   email: "thanhminh.uit@gmail.com",
   github: "https://github.com/minttran9001",
+  resume: "/Tran-Thanh-Minh-CV.pdf",
 };
 
 export type Experience = {
