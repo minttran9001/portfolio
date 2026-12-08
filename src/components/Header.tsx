@@ -1,29 +1,34 @@
 import { profile } from "../data";
+import { useLang } from "../i18n/context";
+import { messages } from "../i18n/messages";
 import { SECTIONS } from "../sections";
 import { ArrowIcon, GithubIcon, MailIcon } from "./icons";
+import { LangSwitch } from "./LangSwitch";
 
 export function Header({ active }: { active: string }) {
+  const { t } = useLang();
   return (
     <header className="intro">
       <div>
-        <p className="eyebrow">Hi, my name is</p>
+        <LangSwitch />
+        <p className="eyebrow">{t(messages.greeting)}</p>
         <h1>
           <a href="/">{profile.name}</a>
         </h1>
-        <h2>{profile.title}</h2>
-        <p className="tagline">{profile.tagline}</p>
+        <h2>{t(profile.title)}</h2>
+        <p className="tagline">{t(profile.tagline)}</p>
         <a className="resume-btn" href={profile.resume} target="_blank" rel="noreferrer">
-          Download CV
+          {t(messages.downloadCv)}
           <ArrowIcon />
         </a>
 
-        <nav className="nav" aria-label="In-page navigation">
+        <nav className="nav" aria-label={t(messages.navLabel)}>
           <ul>
-            {SECTIONS.map(({ id, label }) => (
+            {SECTIONS.map((id) => (
               <li key={id}>
                 <a href={`#${id}`} className={active === id ? "active" : undefined}>
                   <span className="nav-line" />
-                  <span className="nav-text">{label}</span>
+                  <span className="nav-text">{t(messages.sections[id])}</span>
                 </a>
               </li>
             ))}
@@ -31,7 +36,7 @@ export function Header({ active }: { active: string }) {
         </nav>
       </div>
 
-      <ul className="socials" aria-label="Social links">
+      <ul className="socials" aria-label={t(messages.socialLabel)}>
         <li>
           <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub">
             <GithubIcon />
@@ -42,7 +47,7 @@ export function Header({ active }: { active: string }) {
             <MailIcon />
           </a>
         </li>
-        <li className="location">{profile.location}</li>
+        <li className="location">{t(profile.location)}</li>
       </ul>
     </header>
   );

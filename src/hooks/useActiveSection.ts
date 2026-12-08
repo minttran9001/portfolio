@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { SECTIONS } from "../sections";
 
 export function useActiveSection() {
-  const [active, setActive] = useState<string>(SECTIONS[0].id);
+  const [active, setActive] = useState<string>(SECTIONS[0]);
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {
@@ -12,7 +12,7 @@ export function useActiveSection() {
       },
       { rootMargin: "-40% 0px -55% 0px" },
     );
-    SECTIONS.forEach(({ id }) => {
+    SECTIONS.forEach((id) => {
       const el = document.getElementById(id);
       if (el) observer.observe(el);
     });

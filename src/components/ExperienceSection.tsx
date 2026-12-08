@@ -1,12 +1,15 @@
-import { experience, profile, type Experience } from "../data";
+import { education, experience, profile, type Experience } from "../data";
+import { useLang } from "../i18n/context";
+import { messages } from "../i18n/messages";
 import { ArrowIcon } from "./icons";
 import { Tags } from "./Tags";
 
 function ExperienceCard({ job }: { job: Experience }) {
-  const title = `${job.role} · ${job.company}`;
+  const { t } = useLang();
+  const title = `${t(job.role)} · ${job.company}`;
   return (
     <li className="card">
-      <p className="card-meta">{job.period}</p>
+      <p className="card-meta">{t(job.period)}</p>
       <div>
         <h4>
           {job.url ? (
@@ -18,9 +21,9 @@ function ExperienceCard({ job }: { job: Experience }) {
             <span>{title}</span>
           )}
         </h4>
-        <p>{job.summary}</p>
+        <p>{t(job.summary)}</p>
         <ul className="highlights">
-          {job.highlights.map((h) => (
+          {t(job.highlights).map((h) => (
             <li key={h}>{h}</li>
           ))}
         </ul>
@@ -31,22 +34,23 @@ function ExperienceCard({ job }: { job: Experience }) {
 }
 
 export function ExperienceSection() {
+  const { t } = useLang();
   return (
-    <section id="experience" aria-label="Work experience">
-      <h3 className="section-title">Experience</h3>
+    <section id="experience" aria-label={t(messages.sections.experience)}>
+      <h3 className="section-title">{t(messages.sections.experience)}</h3>
       <ol className="cards">
         {experience.map((job) => (
           <ExperienceCard key={job.company} job={job} />
         ))}
       </ol>
       <a className="resume-link" href={profile.resume} target="_blank" rel="noreferrer">
-        View full résumé
+        {t(messages.fullResume)}
         <ArrowIcon />
       </a>
       <p className="education">
-        <span className="card-meta">2017 — 2022</span>
+        <span className="card-meta">{education.period}</span>
         <span>
-          Information Systems · <strong>University of Information Technology</strong>, Ho Chi Minh City
+          {t(education.major)} · <strong>{t(education.school)}</strong>, {t(education.city)}
         </span>
       </p>
     </section>

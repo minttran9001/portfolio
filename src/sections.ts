@@ -1,6 +1,2 @@
-export const SECTIONS = [
-  { id: "about", label: "About" },
-  { id: "experience", label: "Experience" },
-  { id: "projects", label: "Projects" },
-  { id: "skills", label: "Skills" },
-] as const;
+export const SECTIONS = ["about", "experience", "projects", "skills"] as const;
+export type SectionId = (typeof SECTIONS)[number];
