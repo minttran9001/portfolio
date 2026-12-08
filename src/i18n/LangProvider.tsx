@@ -9,8 +9,7 @@ const isLang = (value: unknown): value is Lang => LANGS.some((code) => code === 
 
 function initialLang(): Lang {
   const stored = localStorage.getItem(STORAGE_KEY);
-  if (isLang(stored)) return stored;
-  return navigator.language.toLowerCase().startsWith("vi") ? "vi" : "en";
+  return isLang(stored) ? stored : "en";
 }
 
 export function LangProvider({ children }: { children: ReactNode }) {
