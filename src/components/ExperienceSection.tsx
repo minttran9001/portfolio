@@ -49,8 +49,11 @@ export function ExperienceSection() {
       </a>
       <p className="education">
         <span className="card-meta">{education.period}</span>
-        <span>
-          {t(education.major)} · <strong>{t(education.school)}</strong>, {t(education.city)}
+        <span className="education-body">
+          <img className="education-logo" src={education.logo} alt="" width={48} height={57} />
+          <span>
+            {t(education.major)} · <strong>{t(education.school)}</strong>, {t(education.city)}
+          </span>
         </span>
       </p>
     </section>

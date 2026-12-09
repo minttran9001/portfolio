@@ -206,6 +206,19 @@ section > p {
   margin: 0.5rem 0 0;
   font-size: 0.925rem;
 }
+.education-body {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.education-logo {
+  flex: none;
+  width: 3rem;
+  height: auto;
+  padding: 0.35rem;
+  border-radius: 0.5rem;
+  background: #fff;
+}
 
 .card-meta {
   margin: 0;

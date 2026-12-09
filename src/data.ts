@@ -32,6 +32,7 @@ export const education = {
   major: l("Information Systems", "Hệ thống thông tin"),
   school: l("University of Information Technology", "Trường Đại học Công nghệ Thông tin"),
   city: l("Ho Chi Minh City", "TP. Hồ Chí Minh"),
+  logo: "/logos/uit.png",
 };
 
 export type Experience = {
