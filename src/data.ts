@@ -8,6 +8,7 @@ export const profile = {
     "Tôi xây dựng các sản phẩm web có khả năng mở rộng và hiệu năng cao cho khách hàng quốc tế, từ frontend, backend đến cloud.",
   ),
   location: l("Ho Chi Minh City, Viet Nam", "TP. Hồ Chí Minh, Việt Nam"),
+  availability: l("Open to relocation", "Sẵn sàng chuyển nơi làm việc"),
   email: "thanhminh.uit@gmail.com",
   github: "https://github.com/minttran9001",
   resume: "/Tran-Thanh-Minh-CV.pdf",

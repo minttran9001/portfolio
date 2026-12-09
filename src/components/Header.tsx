@@ -17,6 +17,10 @@ export function Header({ active }: { active: string }) {
         </h1>
         <h2>{t(profile.title)}</h2>
         <p className="tagline">{t(profile.tagline)}</p>
+        <p className="availability">
+          <span className="availability-dot" aria-hidden="true" />
+          {t(profile.availability)}
+        </p>
         <a className="resume-btn" href={profile.resume} target="_blank" rel="noreferrer">
           {t(messages.downloadCv)}
           <ArrowIcon />

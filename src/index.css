@@ -6,6 +6,8 @@
   --text-dim: #64748b;
   --accent: #fbbf72;
   --accent-soft: rgba(251, 191, 114, 0.12);
+  --green: #4ade80;
+  --green-soft: rgba(74, 222, 128, 0.1);
   --radius: 10px;
   --font: "Inter", system-ui, -apple-system, sans-serif;
   --mono: "JetBrains Mono", ui-monospace, monospace;
@@ -116,6 +118,27 @@ strong {
 .tagline {
   max-width: 22rem;
   margin: 1rem 0 0;
+}
+
+.availability {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1rem 0 0;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background: var(--green-soft);
+  color: var(--green);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+.availability-dot {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.25);
 }
 
 .nav {
