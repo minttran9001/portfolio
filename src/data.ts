@@ -48,7 +48,7 @@ export type Experience = {
 
 export const experience: Experience[] = [
   {
-    period: l("Dec 2023 — Oct 2026", "12/2023 — 10/2026"),
+    period: l("Dec 2024 — Oct 2026", "12/2024 — 10/2026"),
     role: l("Software Engineer", "Kỹ sư phần mềm"),
     company: "Mogul.sg",
     url: "https://www.mogul.sg",
@@ -75,7 +75,7 @@ export const experience: Experience[] = [
     tech: ["React", "Next.js", "TypeScript", "Redux Toolkit", "RTK Query", "TailwindCSS", "Node.js", "PostgreSQL", "Vitest"],
   },
   {
-    period: l("May 2020 — Dec 2023", "05/2020 — 12/2023"),
+    period: l("May 2020 — Dec 2024", "05/2020 — 12/2024"),
     role: l("Software Engineer", "Kỹ sư phần mềm"),
     company: "Journey Horizon",
     url: "https://www.journeyh.io",
@@ -86,6 +86,7 @@ export const experience: Experience[] = [
     highlights: l(
       [
         "Designed marketplace transaction workflows with Express.js, Redis, BullMQ and microservices using DDD.",
+        "Designed and implemented a microfrontend architecture to split large frontend apps into independent modules.",
         "Integrated Stripe and PayPal — payment states, webhooks and failure handling.",
         "Shipped real-time collaboration: messaging, Twilio video conferencing and collaborative whiteboards.",
         "Built CI/CD with CircleCI and GitHub Actions, deploying Docker images via AWS ECR, ECS/Fargate and ALB.",
@@ -93,13 +94,14 @@ export const experience: Experience[] = [
       ],
       [
         "Thiết kế luồng giao dịch marketplace với Express.js, Redis, BullMQ và microservices theo DDD.",
+        "Thiết kế và triển khai kiến trúc microfrontend để tách các ứng dụng frontend lớn thành những module độc lập.",
         "Tích hợp Stripe và PayPal: trạng thái thanh toán, webhook và xử lý lỗi.",
         "Phát triển tính năng cộng tác real-time: nhắn tin, gọi video với Twilio và bảng trắng cộng tác.",
         "Xây dựng CI/CD với CircleCI và GitHub Actions, deploy Docker image qua AWS ECR, ECS/Fargate và ALB.",
         "Hướng dẫn các bạn junior qua code review và chia sẻ kiến thức.",
       ],
     ),
-    tech: ["React", "Next.js", "TypeScript", "Node.js", "Express.js", "Microservices", "DDD", "PostgreSQL", "DynamoDB", "Redis", "BullMQ", "Stripe", "PayPal", "Twilio", "Strapi", "Firebase", "AWS", "Docker"],
+    tech: ["React", "Next.js", "TypeScript", "Node.js", "Express.js", "Microservices", "Microfrontends", "DDD", "PostgreSQL", "DynamoDB", "Redis", "BullMQ", "Stripe", "PayPal", "Twilio", "Strapi", "Firebase", "AWS", "Docker"],
   },
 ];
 
@@ -514,7 +516,7 @@ export const moreProjects: { name: string; url: string }[] = [
 export const skills: { group: Localized<string>; items: string[] }[] = [
   {
     group: l("Frontend", "Frontend"),
-    items: ["React", "Next.js", "TypeScript", "Redux Toolkit", "RTK Query", "TailwindCSS", "SCSS", "shadcn/ui", "MUI"],
+    items: ["React", "Next.js", "TypeScript", "Redux Toolkit", "RTK Query", "TailwindCSS", "SCSS", "shadcn/ui", "MUI", "Microfrontends"],
   },
   {
     group: l("Backend", "Backend"),
@@ -522,11 +524,11 @@ export const skills: { group: Localized<string>; items: string[] }[] = [
   },
   {
     group: l("Cloud & DevOps", "Cloud & DevOps"),
-    items: ["AWS (EC2, ECS, Lambda, S3, DynamoDB, SES)", "Docker", "CircleCI", "GitHub Actions", "Firebase"],
+    items: ["AWS (EC2, ECS, ECR, Lambda, S3, DynamoDB, SES, ALB)", "Docker", "CircleCI", "GitHub Actions", "Firebase"],
   },
   { group: l("Testing", "Kiểm thử"), items: ["Vitest", "Playwright", "Integration testing", "API mocking"] },
   {
     group: l("Integrations", "Tích hợp"),
-    items: ["Stripe", "PayPal", "Twilio", "Google APIs", "Shippo", "Sendcloud", "Strapi CMS"],
+    items: ["Stripe", "PayPal", "Twilio", "Google APIs", "Shippo", "Sendcloud", "MyParcel", "Strapi CMS"],
   },
 ];
